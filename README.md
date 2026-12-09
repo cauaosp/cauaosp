@@ -1,10 +1,11 @@
 # Desenvolvedor Full Stack ⛃⛂
 
 ## 🎓 Olá! Sou o Cauã Paiva.
+Graduado em Análise e Desenvolvimento de Sistemas, tenho experiências com projetos ágeis que atuei no desenvolvimento de aplicações, interfaces web e integração de APIs.
 
-Estou finalizando a graduação em Análise e Desenvolvimento de Sistemas e direcionando minha carreira para **engenharia de dados**.
+Atualmente, tenho interesse em Engenharia de Dados e processamento de informações, explorando tecnologias como Web Scraping, ETL e Machine Learning.
 
-Ao longo da minha experiência em fintech, empresa júnior e hotelaria, trabalhei com backend, bancos de dados e redes. Atualmente, estou aprofundando meus conhecimentos em **Web Scraping, Machine Learning e ETL**.
+Conheça meu [portfólio](https://webportifolios.vercel.app/) com alguns projetos pessoais e currículo.
 
 ## 🧑‍💻 Stacks
 
@@ -20,10 +21,8 @@ Ao longo da minha experiência em fintech, empresa júnior e hotelaria, trabalhe
 
 ## 📫 Contato
 
-🔹 LinkedIn: https://www.linkedin.com/in/cauaosp/
-
-🔹 Webportfolio: https://webportifolios.vercel.app/
-
 🔹 E-mail: cauaosp20@gmail.com
+
+🔹 LinkedIn: https://www.linkedin.com/in/cauaosp/
 
 ![snake gif](https://raw.githubusercontent.com/cauaosp/cauaosp/output/github-snake.svg)
