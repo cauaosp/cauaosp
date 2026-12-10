@@ -3,7 +3,7 @@
 ## 🎓 Olá! Sou o Cauã Paiva.
 Graduado em Análise e Desenvolvimento de Sistemas, tenho experiências com projetos ágeis que atuei no desenvolvimento de aplicações, interfaces web e integração de APIs.
 
-Atualmente, tenho interesse em Engenharia de Dados e cidades inteligentes, explorando tecnologias como Web Scraping, ETL e Machine Learning.
+Atualmente, tenho interesse em Engenharia de Dados e cidades inteligentes, estou explorando tecnologias como Web Scraping, ETL e Machine Learning.
 
 Conheça meu [portfólio](https://webportifolios.vercel.app/) com alguns projetos pessoais e currículo.
 
